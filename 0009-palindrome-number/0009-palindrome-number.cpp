@@ -5,10 +5,7 @@ public:
         string res=s;
         //int i=0,j=n-1;
         reverse(s.begin(),s.end());
-        bool found =false;
-        if(s==res) found =true;
-        else found =false;
-        if(found) return true;
+        if(s==res)  return true;
         else return false;
         
         }    

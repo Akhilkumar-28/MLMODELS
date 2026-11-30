@@ -179,6 +179,7 @@ Or open in Google Colab and run all cells.
 | [0001-two-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
+| [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0238-product-of-array-except-self) |
@@ -218,6 +219,7 @@ Or open in Google Colab and run all cells.
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0704-binary-search) |
 ## Sorting

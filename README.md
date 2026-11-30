@@ -181,6 +181,7 @@ Or open in Google Colab and run all cells.
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0560-subarray-sum-equals-k) |
@@ -220,6 +221,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0704-binary-search) |
 ## Sorting

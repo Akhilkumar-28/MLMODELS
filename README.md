@@ -202,6 +202,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
 ## Sliding Window
 |  |
 | ------- |
@@ -211,6 +212,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
+| [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |

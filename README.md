@@ -181,6 +181,7 @@ Or open in Google Colab and run all cells.
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -197,6 +198,7 @@ Or open in Google Colab and run all cells.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Prefix Sum
 |  |
@@ -236,6 +238,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
 ## Math
 |  |
 | ------- |

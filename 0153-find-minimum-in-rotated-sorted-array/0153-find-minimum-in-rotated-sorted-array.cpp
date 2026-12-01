@@ -12,7 +12,7 @@ public:
                 low=mid+1;
                 //mini=min(nums[mid],mini);
             }
-            else if(nums[mid]<nums[high])
+            else 
             {
                 high=mid;
                 //mini=min(nums[mid],mini);

@@ -182,6 +182,7 @@ Or open in Google Colab and run all cells.
 | [0033-search-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0056-merge-intervals) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -235,6 +236,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0056-merge-intervals) |
 ## Greedy
 |  |
 | ------- |
@@ -245,4 +247,8 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0009-palindrome-number) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->

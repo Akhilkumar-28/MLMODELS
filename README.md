@@ -256,4 +256,12 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0176-second-highest-salary](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0176-second-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0196-delete-duplicate-emails) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->

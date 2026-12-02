@@ -251,4 +251,8 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0056-merge-intervals) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->

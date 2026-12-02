@@ -211,6 +211,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
 ## Sliding Window
 |  |
@@ -264,4 +265,12 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0206-reverse-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->

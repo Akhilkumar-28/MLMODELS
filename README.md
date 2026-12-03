@@ -277,6 +277,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -311,11 +312,13 @@ Or open in Google Colab and run all cells.
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Breadth-First Search
@@ -326,6 +329,7 @@ Or open in Google Colab and run all cells.
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->

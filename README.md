@@ -187,6 +187,7 @@ Or open in Google Colab and run all cells.
 | [0134-gas-station](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
@@ -329,6 +330,7 @@ Or open in Google Colab and run all cells.
 | [0098-validate-binary-search-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0543-diameter-of-binary-tree) |
@@ -337,6 +339,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
@@ -357,4 +360,12 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0543-diameter-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->

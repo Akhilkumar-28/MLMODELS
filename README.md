@@ -349,6 +349,7 @@ Or open in Google Colab and run all cells.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -361,6 +362,7 @@ Or open in Google Colab and run all cells.
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0994-rotting-oranges) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -385,6 +387,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
@@ -396,6 +399,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0133-clone-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0207-course-schedule) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |

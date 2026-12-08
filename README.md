@@ -204,6 +204,7 @@ Or open in Google Colab and run all cells.
 | [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0560-subarray-sum-equals-k) |
 ## Dynamic Programming
@@ -277,6 +278,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -401,4 +403,12 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->

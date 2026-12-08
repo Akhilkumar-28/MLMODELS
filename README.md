@@ -211,6 +211,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
@@ -267,6 +268,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
 ## Quicksort
 |  |
 | ------- |
@@ -419,4 +421,8 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->

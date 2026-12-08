@@ -238,6 +238,7 @@ Or open in Google Colab and run all cells.
 | [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
 ## Binary Search
 |  |
 | ------- |
@@ -253,6 +254,7 @@ Or open in Google Colab and run all cells.
 | [0015-3sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
@@ -302,6 +304,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -407,8 +410,13 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
+| [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0146-lru-cache) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->

@@ -201,6 +201,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0001-two-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
@@ -222,6 +223,7 @@ Or open in Google Colab and run all cells.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
@@ -345,6 +347,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0100-same-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0207-course-schedule) |
@@ -394,4 +397,8 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->

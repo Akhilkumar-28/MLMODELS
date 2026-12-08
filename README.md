@@ -195,6 +195,7 @@ Or open in Google Colab and run all cells.
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0994-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -344,6 +345,7 @@ Or open in Google Colab and run all cells.
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -373,4 +375,5 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->

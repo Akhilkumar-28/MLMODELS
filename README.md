@@ -192,6 +192,7 @@ Or open in Google Colab and run all cells.
 | [0238-product-of-array-except-self](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0560-subarray-sum-equals-k) |
+| [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
@@ -334,6 +335,7 @@ Or open in Google Colab and run all cells.
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -341,6 +343,7 @@ Or open in Google Colab and run all cells.
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 ## Binary Tree
 |  |
 | ------- |
@@ -364,8 +367,10 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->

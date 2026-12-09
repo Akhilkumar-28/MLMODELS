@@ -216,6 +216,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0055-jump-game](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0300-longest-increasing-subsequence) |
@@ -233,6 +234,7 @@ Or open in Google Colab and run all cells.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0127-word-ladder) |
 | [1143-longest-common-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1143-longest-common-subsequence) |

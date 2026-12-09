@@ -191,6 +191,7 @@ Or open in Google Colab and run all cells.
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0238-product-of-array-except-self) |
+| [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
@@ -215,6 +216,7 @@ Or open in Google Colab and run all cells.
 | [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
 |  |
@@ -362,6 +364,7 @@ Or open in Google Colab and run all cells.
 | [0200-number-of-islands](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1971-find-if-path-exists-in-graph) |
@@ -431,4 +434,12 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0070-climbing-stairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

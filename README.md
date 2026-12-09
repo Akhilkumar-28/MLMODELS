@@ -194,6 +194,7 @@ Or open in Google Colab and run all cells.
 | [0300-longest-increasing-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0416-partition-equal-subset-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0704-binary-search) |
@@ -219,6 +220,7 @@ Or open in Google Colab and run all cells.
 | [0198-house-robber](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0416-partition-equal-subset-sum) |
 | [1143-longest-common-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1143-longest-common-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akhilkumar-28/MLMODELS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
@@ -444,6 +446,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -456,4 +459,8 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1143-longest-common-subsequence) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->

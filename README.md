@@ -286,6 +286,7 @@ Or open in Google Colab and run all cells.
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0176-second-highest-salary) |
+| [0180-consecutive-numbers](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0180-consecutive-numbers) |
 | [0196-delete-duplicate-emails](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0196-delete-duplicate-emails) |
 ## Linked List
 |  |

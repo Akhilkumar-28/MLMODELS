@@ -297,6 +297,7 @@ Or open in Google Colab and run all cells.
 | [0595-big-countries](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1683-invalid-tweets) |
+| [1729-find-followers-count](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Akhilkumar-28/MLMODELS/tree/master/1757-recyclable-and-low-fat-products) |
 ## Linked List
 |  |

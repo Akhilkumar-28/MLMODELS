@@ -289,6 +289,7 @@ Or open in Google Colab and run all cells.
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0176-second-highest-salary) |
 | [0180-consecutive-numbers](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/Akhilkumar-28/MLMODELS/tree/master/0182-duplicate-emails) |
